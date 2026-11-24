@@ -28,9 +28,10 @@ Três fluxos de negócio:
 | [Arquitetura](Arquitetura) | Camadas, stack e visão C4 |
 | [API](API) | Endpoints HTTP e perfis |
 | [Autenticação](Autenticacao) | JWT, perfis gestor/técnico |
-| [Casos de Uso](Casos-de-Uso) | UC01–UC11 |
+| [Casos de Uso](Casos-de-Uso) | UC01–UC15 |
 | [Modelagem de Dados](Modelagem-de-Dados) | Entidades e Prisma |
 | [CI/CD e Qualidade](CI-CD-e-Qualidade) | GitHub Actions e SonarCloud |
+| [Observabilidade](Observabilidade) | Prometheus, Grafana e `/api/metrics` |
 | [Documentação Técnica](Documentacao-Tecnica) | Links para `docs/` no repositório |
 
 ## Links rápidos
@@ -38,8 +39,8 @@ Três fluxos de negócio:
 * [README do repositório](https://github.com/MiguelRBTT/slanko/blob/main/README.md)
 * [CI (GitHub Actions)](https://github.com/MiguelRBTT/slanko/actions)
 * [SonarCloud](https://sonarcloud.io/summary/new_code?id=MiguelRBTT_slanko)
-* App local: [http://localhost:3000](http://localhost:3000) (após `npm run dev`)
+* App local: [https://localhost:3000](https://localhost:3000) (após `npm run dev`; sem HTTPS, `npm run dev:http`)
 
 ## Status
 
-Back-end, front-end (dashboard), testes, CI e SonarCloud concluídos. Observabilidade (Grafana/Prometheus) e metas globais de cobertura 75%/25% seguem no roadmap.
+Back-end, front-end (dashboard), testes (metas 75%/25%), CI, SonarCloud, Wiki e observabilidade (Prometheus/Grafana) concluídos.
